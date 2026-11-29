@@ -31,5 +31,6 @@
 <Day Date="1/8/2027" FormatDate="20270108" ParkHours="10:00AM - 7:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="1/9/2027" FormatDate="20270109" ParkHours="10:00AM - 7:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="1/10/2027" FormatDate="20270110" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
+<Day Date="1/16/2027" FormatDate="20270116" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 </Days>
 </Hours>
