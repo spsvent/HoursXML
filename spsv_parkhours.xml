@@ -6,9 +6,6 @@
 <Day Date="12/26/2026" FormatDate="20261226" ParkHours="10:00AM - 7:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/27/2026" FormatDate="20261227" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/28/2026" FormatDate="20261228" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
-<Day Date="12/29/2026" FormatDate="20261229" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
-<Day Date="12/30/2026" FormatDate="20261230" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
-<Day Date="12/31/2026" FormatDate="20261231" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="1/1/2027" FormatDate="20270101" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="1/2/2027" FormatDate="20270102" ParkHours="10:00AM - 7:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="1/3/2027" FormatDate="20270103" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
