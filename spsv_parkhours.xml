@@ -1,11 +1,11 @@
 <Hours>
 <Days>
-<Day Date="12/24/2026" FormatDate="20261224" ParkHours="10:00AM - 4:30PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
+<Day Date="12/24/2026" FormatDate="20261224" ParkHours="10:00AM - 4:30PM" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="12/25/2026" FormatDate="20261225" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="12/26/2026" FormatDate="20261226" ParkHours="10:00AM - 7:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/27/2026" FormatDate="20261227" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/28/2026" FormatDate="20261228" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
-<Day Date="12/29/2026" FormatDate="20261229" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
+<Day Date="12/29/2026" FormatDate="20261229" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/30/2026" FormatDate="20261230" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="12/31/2026" FormatDate="20261231" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="1/1/2027" FormatDate="20270101" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
