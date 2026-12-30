@@ -1,6 +1,5 @@
 <Hours>
 <Days>
-<Day Date="12/29/2026" FormatDate="20261229" ParkHours="10:00AM - 6:00PM" WaterParkHours="10:00AM - 4:00PM" HasWaterPark="true"/>
 <Day Date="12/30/2026" FormatDate="20261230" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="12/31/2026" FormatDate="20261231" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
 <Day Date="1/1/2027" FormatDate="20270101" ParkHours="Closed" WaterParkHours="Closed" HasWaterPark="true"/>
